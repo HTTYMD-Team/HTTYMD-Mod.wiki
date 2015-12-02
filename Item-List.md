@@ -1,0 +1,22 @@
+- [x] Gronkle Iron Ingot
+- [x] Gronkle Iron Tools (based off Vanilla Tools)
+- [x] Gronkle Iron Sword
+- [x] Dagger (Vanilla Materials and Gronkle Iron)
+- [x] Warhammer (Vanilla Materials and Gronkle Iron)
+- [x] Waraxe (Vanilla Materials and Gronkle Iron)
+- [x] Club (Vanilla Materials and Gronkle Iron)
+- [x] Mace (Vanilla Materials and Gronkle Iron)
+- [x] Shields (Vanilla Materials and Gronkle Iron)
+- [x] Hiccup's Inferno
+- [x] Hiccup's Glide Suit (all parts)
+- [x] Wing Item
+- [x] Crossbow
+- [ ] Hiccup's Shield
+- [x] Food
+ - [x] Mutton
+   - [x] Cooked Mutton
+ - [x] Crab
+ - [x] Honeycomb
+ - [x] Fireweed
+ - [x] Scented flower 
+ - [x] Dragon-nip
