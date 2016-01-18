@@ -16,4 +16,7 @@ To enable multiple dragons with specified food: `[<dragon name>,<dragon name>,..
 
 To disable dragons: `...,![<dragon name>,<dragon name>,...],...`
 
+##Possible Enhancements
+We might plan on allowing commands to control this, and further in the future we might even accept NBT modification (which means that map makers will be able to customize individual dragons and not the whole species). Discussions for such features are in progress
+
 Note: The options at the end take precedence. You can add individual dragons outside of a list however, to add additional food.
